@@ -1,0 +1,103 @@
+body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f2f2f2;
+            color: #333;
+        }
+
+        .kepala {
+            background-color: #24476b;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        .menu {
+            background-color: #18324d;
+            padding: 1px;
+        }
+
+        .menu ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            padding: 0;
+            margin: 0;
+        }
+
+        .menu ul li {
+            padding: 15px 20px;
+        }
+
+        .menu a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .menu a:hover {
+            color: #b9d8f5;
+        }
+
+        .samping {
+            background-color: white;
+            width: 25%;
+            float: left;
+            box-sizing: border-box;
+            padding: 20px;
+            margin: 20px 1%;
+            border-radius: 5px;
+        }
+
+        .samping .profil {
+            width: 100%;
+            border-radius: 5px;
+        }
+
+        .samping h3 {
+            color: #24476b;
+        }
+
+        .tengah {
+            background-color: white;
+            width: 70%;
+            min-height: 300px;
+            float: left;
+            box-sizing: border-box;
+            padding: 20px;
+            margin: 20px 1%;
+            border-radius: 5px;
+        }
+
+        .tengah h3 {
+            color: #24476b;
+        }
+
+        .kaki {
+            background-color: #18324d;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            clear: both;
+        }
+        .kaki a {
+            color:#77c2ff;
+            text-align: center;
+            padding: 10px;
+            clear: both;
+        }
+        @media screen and (max-width: 600px) {
+            .menu ul {
+                flex-wrap: wrap;
+            }
+
+            .samping, .tengah {
+                width: 94%;
+                margin: 3%;
+            }
+     img {
+    width: 150px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+    }
