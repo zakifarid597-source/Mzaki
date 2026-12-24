@@ -86,6 +86,7 @@ body {
             clear: both;
         }
         @media screen and (max-width: 600px) {
+        }
             .menu ul {
                 flex-wrap: wrap;
             }
@@ -100,4 +101,46 @@ body {
     object-fit: cover;
     border-radius: 10px;
 }
-    }
+img, video, iframe {
+            max-width: 100%;
+            height: auto;
+        }
+
+
+        @media screen and (max-width: 900px) {
+            .samping, .tengah {
+                width: 96%;
+                float: none;
+                margin: 15px auto;
+            }
+        }
+
+        @media screen and (max-width: 600px) {
+            .kepala {
+                padding: 15px;
+                font-size: 0.95em;
+            }
+
+            .menu ul li {
+                padding: 10px 12px;
+            }
+
+            .samping, .tengah {
+                float: none;
+                width: 94%;
+                margin: 10px auto;
+                padding: 15px;
+            }
+
+            .samping .profil {
+                max-width: 200px;
+                height: auto;
+                display: block;
+                margin: 0 auto 15px;
+            }
+
+            .kaki {
+                font-size: 0.85em;
+                padding: 15px 10px;
+            }
+        }
