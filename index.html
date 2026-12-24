@@ -4,9 +4,10 @@
         <title>ZAKIII</title>
         <link rel="stylesheet" href="style.css">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     </head>
 <body>
-        <div class="kepala">
+        <div class="kepala" data-aos="fade-down">
             <h1>INDONESIA'S LEGAL EMERGENCY !!!</h1>
         </div>
 
@@ -17,16 +18,17 @@
                 <li><a href="#">Korupsi</a></li>
                 <li><a href="#">Penyalahgunaan Kekuasaan</a></li>
                 <li><a href="#">Imparsialitas</a></li>
+                <li><button class="btn-darkmode" onclick="toggleDarkMode()">🌙 Dark Mode</button></li>
             </ul>
         </div>
 
-        <div class="samping">
+        <div class="samping" data-aos="fade-right">
             <h2>SAYA?</h2>
             <img src="images/profil.jpeg" class="profil">
             <p>saya hanya seorang mahasiswa yang menolak keras negara indonesia dipimpin oleh pemimpin yang melanggar aturan, lalu mengubah aturan agar dirinya tidak melanggar aturan.</p>
         </div>
 
-        <div class="tengah">
+        <div class="tengah" data-aos="fade-up" data-aos-delay="150">
             <h3>Indonesia menghadapi berbagai persoalan dalam penegakan hukum dan keadilan.
                 Korupsi serta penyalahgunaan kekuasaan masih menjadi tantangan serius.
                 Muncul anggapan bahwa hukum tajam ke bawah, tetapi tumpul ke atas.
@@ -39,7 +41,7 @@
             </h3>
         </div>
 
-        <div class="kaki">
+        <div class="kaki" data-aos="fade-up">
             <h3>Keadilan sosial bagi seluruh rakyat indonesia?
         <br>
             <a href="https://www.instagram.com/F.Zakiii_/" class="tombol">
@@ -49,5 +51,22 @@
         <a href="https://github.com/zakifarid597-source" class="tombol">@Github</a>
             </h3>
         </div>
+        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+        <script>
+            // Mengaktifkan AOS
+            AOS.init({
+                duration: 800,
+                once: true
+            });
+            function toggleDarkMode() {
+                document.body.classList.toggle('dark-mode');
+                const btn = document.querySelector('.btn-darkmode');
+                if (document.body.classList.contains('dark-mode')) {
+                    btn.textContent = '☀️ Light Mode';
+                } else {
+                    btn.textContent = '🌙 Dark Mode';
+                }
+            }
+        </script>
     </body>
 </html>
