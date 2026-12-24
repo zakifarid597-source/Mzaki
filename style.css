@@ -21,6 +21,7 @@ body {
             list-style: none;
             display: flex;
             justify-content: center;
+            align-items: center;
             padding: 0;
             margin: 0;
         }
@@ -106,7 +107,7 @@ img, video, iframe {
             height: auto;
         }
 
-
+    
         @media screen and (max-width: 900px) {
             .samping, .tengah {
                 width: 96%;
@@ -115,6 +116,7 @@ img, video, iframe {
             }
         }
 
+    
         @media screen and (max-width: 600px) {
             .kepala {
                 padding: 15px;
@@ -143,4 +145,62 @@ img, video, iframe {
                 font-size: 0.85em;
                 padding: 15px 10px;
             }
+        }
+
+
+        body, .kepala, .menu, .samping, .tengah, .kaki {
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+
+        .btn-darkmode {
+            background-color: #24476b;
+            color: white;
+            border: 1px solid #b9d8f5;
+            padding: 6px 12px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 0.9em;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn-darkmode:hover {
+            background-color: #b9d8f5;
+            color: #18324d;
+        }
+
+        /* Warna saat Dark Mode aktif */
+        body.dark-mode {
+            background-color: #121212;
+            color: #e0e0e0;
+        }
+
+        body.dark-mode .kepala {
+            background-color: #0d1b2a;
+            color: #f0f4f8;
+        }
+
+        body.dark-mode .menu,
+        body.dark-mode .kaki {
+            background-color: #09131f;
+        }
+
+        body.dark-mode .samping,
+        body.dark-mode .tengah {
+            background-color: #1e1e1e;
+            color: #e0e0e0;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+        }
+
+        body.dark-mode .samping h3,
+        body.dark-mode .tengah h3 {
+            color: #77c2ff;
+        }
+
+        body.dark-mode .menu a:hover {
+            color: #77c2ff;
+        }
+
+        [data-aos] {
+            will-change: transform, opacity;
         }
